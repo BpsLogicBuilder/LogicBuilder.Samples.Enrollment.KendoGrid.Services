@@ -1,3 +1,4 @@
+* 2026-12-17 - AB#292: Assign database permissions to BSL service Entra ID.
 * 2026-11-17 - AB#270: Exclude Program.cs from tests in dotnet-sonarscanner.
 * 2026-11-17 - AB#270: Exclude Program.cs from tests.
 * 2026-11-17 - AB#270: Fix test configuration to use settings.

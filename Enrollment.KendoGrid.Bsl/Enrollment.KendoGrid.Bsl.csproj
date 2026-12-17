@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <Nullable>enable</Nullable>
     <UserSecretsId>a3ae9c17-5427-470b-b5d1-321330635379</UserSecretsId>
     <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
@@ -9,9 +9,13 @@
   </PropertyGroup>
 
   <ItemGroup>
-		<PackageReference Include="Azure.Monitor.OpenTelemetry.AspNetCore" Version="1.5.0" />
+		<PackageReference Include="Azure.Monitor.OpenTelemetry.AspNetCore" Version="1.6.0" />
 		<PackageReference Include="LogicBuilder.App.KendoGrid.Bsl.Utils" Version="1.0.5" />
-		<PackageReference Include="Microsoft.AspNetCore.Authentication.Certificate" Version="10.0.15" />
+		<PackageReference Include="Microsoft.AspNetCore.Authentication.Certificate" Version="11.0.1" />
+		<PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="11.0.1" />
+		<PackageReference Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
+		<PackageReference Include="Microsoft.Data.SqlClient" Version="8.0.0" />
+		<PackageReference Include="Microsoft.Data.SqlClient.Extensions.Azure" Version="8.0.0" />
     <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.24.1-preview.1" />
   </ItemGroup>
 
